@@ -1,6 +1,10 @@
+using Microsoft.AspNetCore.Mvc;
+using payments_api.Shared.Domain.Payments;
+
 namespace payments_api.Features.SubmitPayment;
 
-public interface IPostPayment
+public interface IPostPaymentUseCase
 {
-    Task<T> HandleASync();
+    Task<Guid> HandleASync(PaymentRequest paymentRequest);
 }
+

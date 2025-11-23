@@ -1,6 +1,8 @@
 namespace payments_api.Shared.Domain.Payments;
 
-public class Payment
-{
-    
-}
+public record PaymentRequest(
+    Guid UserId, 
+    Guid OrderId, 
+    decimal Amount, 
+    string Currency
+);
